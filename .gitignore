@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+runs/
+private/
