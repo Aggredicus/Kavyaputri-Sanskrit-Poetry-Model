@@ -1,0 +1,7 @@
+{
+  "model_parameters": 1000000,
+  "device": "auto",
+  "max_training_hours": 8,
+  "resume_interrupted": true,
+  "save_evidence": true
+}
